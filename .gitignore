@@ -46,3 +46,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Variaveis locais e segredos
+.env
+
+# Pasta de configuracao local do Firebase CLI
+.firebase/
